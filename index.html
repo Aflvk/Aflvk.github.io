@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Aflak — Software Engineer & CS Researcher</title>
+  <meta name="description" content="Portfolio of Abdullah Aflak — Computer Science @ Adelphi (4.0 GPA), SWE Intern @ DigiPros Inc., Undergraduate CS Researcher (Real-Time AI CAD), and ICPC Regionalist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>abdullah<span class="muted">.aflak</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <span id="theme-icon">☀</span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="Abdullah_Aflak_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="status-pill">
+        <span class="pulse" aria-hidden="true"></span>
+        Open to Summer 2027 SWE, Full-Stack &amp; Data Engineering Internships · New York, NY
+      </div>
+      <h1>Building real-time systems, full-stack web platforms &amp; applied AI pipelines.</h1>
+      <p class="lead">
+        I'm <strong>Abdullah Aflak</strong> — a Computer Science student at <strong>Adelphi University</strong> (4.0 GPA, Software Engineering track, Finance minor), <strong>Software Engineer Intern at DigiPros Inc.</strong>, and solo developer of an AI-powered emergency radio CAD monitor advised by the CS Department Chair.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="Abdullah_Aflak_Resume.pdf" target="_blank" rel="noopener">Download Resume (PDF)</a>
+        <a class="btn btn-secondary" href="https://github.com/Aflvk" target="_blank" rel="noopener">GitHub (@Aflvk)</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/abdullah-aflak/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="mailto:aflak0508@gmail.com">aflak0508@gmail.com</a>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-val">4.0 / 4.0</div>
+          <div class="stat-label">Adelphi CS GPA (Expected May 2028)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">70+ Depts</div>
+          <div class="stat-label">Nassau FireCom DSP &amp; AI CAD Coverage</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">200–400</div>
+          <div class="stat-label">Live Viewers on Santa Run GPS Tracker</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-val">#1 Team</div>
+          <div class="stat-label">ICPC 2025 Regional @ Columbia (3/7 Solved)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Engineering</p>
+          <h2>Production Systems &amp; Research</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="systems" type="button">Real-Time / Systems</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack</button>
+          <button class="filter-btn" data-filter="data" type="button">Data / AI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: FireCom CAD -->
+        <article class="card project-card featured" data-tags="systems fullstack data">
+          <div class="card-top">
+            <div>
+              <span class="badge badge-accent">Undergraduate CS Research · Adelphi University</span>
+              <h3>Nassau County FireCom Real-Time AI CAD Monitor</h3>
+            </div>
+            <span class="date-tag">Oct 2026 – Present</span>
+          </div>
+          <p class="card-desc">
+            Sole developer architecting an automated radio-to-CAD emergency dispatch monitor for the Stewart Manor Fire Department, advised by the Chair of Adelphi's Computer Science Department. Captures live 46.10 MHz FireCom audio, decodes paging tones with custom DSP, transcribes dispatches locally with Faster-Whisper, and plots validated incidents in real time.
+          </p>
+
+          <div class="pipeline" aria-label="System architecture pipeline">
+            <div class="pipe-step"><span>01</span>FFmpeg Audio<br /><small>-32dB Silence Gate</small></div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step"><span>02</span>Goertzel DSP<br /><small>DTMF + Two-Tone</small></div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step"><span>03</span>Faster-Whisper<br /><small>PyTorch Local ASR</small></div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step"><span>04</span>Learning Parser<br /><small>Guardrailed HITL</small></div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step"><span>05</span>FastAPI + WS<br /><small>SQLite WAL + Map</small></div>
+          </div>
+
+          <ul class="bullet-list">
+            <li>Implemented custom <strong>NumPy Goertzel-algorithm</strong> frequency analysis decoding ITU-T Q.23 DTMF and Quick-Call two-tone paging across <strong>70+ Nassau County fire/EMS departments</strong>.</li>
+            <li>Built a guardrailed <strong>human-in-the-loop self-learning store</strong> that captures transcript corrections to strip tone-induced Whisper hallucinations and dynamically refine dispatch prompts.</li>
+            <li>Engineered persistent <strong>SQLite (WAL mode)</strong> geocode caching with Nassau bounding-box validation, spiderfied overlapping map pins, 90-second call deduplication, and automated GroupMe alerting.</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="tags">
+              <span>Python</span><span>FastAPI</span><span>WebSockets</span><span>Faster-Whisper</span><span>PyTorch</span><span>NumPy DSP</span><span>SQLite WAL</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/Aflvk/nassau-firecom-cad" target="_blank" rel="noopener">Architecture Case Study ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Santa Run Tracker -->
+        <article class="card project-card" data-tags="systems fullstack">
+          <div class="card-top">
+            <div>
+              <span class="badge badge-green">Production Deployed · 200–400 Live Viewers</span>
+              <h3>Live Santa Run GPS Tracker — Stewart Manor FD</h3>
+            </div>
+            <span class="date-tag">Dec 2026</span>
+          </div>
+          <p class="card-desc">
+            Containerized real-time GPS tracking web application deployed on <code>santa.stewartmanorfire.org</code> via Cloudflare Tunnel so village residents could follow the fire truck live during Stewart Manor Fire Department's annual Santa Run.
+          </p>
+
+          <ul class="bullet-list">
+            <li>Streamed real-time truck positions and live viewer counts over <strong>Server-Sent Events (SSE)</strong> with 25-second proxy-safe heartbeats, gzip compression, and JSON state persistence.</li>
+            <li>Applied <strong>Haversine distance filtering</strong> (&gt;8m movement threshold, 1,500-point rolling polyline) on an interactive <strong>Leaflet.js</strong> map for smooth, noise-free route visualization.</li>
+            <li>Built a PIN-authenticated mobile crew console supporting <strong>HTML5 Geolocation</strong>, <strong>OwnTracks HTTP</strong> payloads, route simulation, and throttled OpenStreetMap Nominatim reverse geocoding with offline coordinate caching.</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="tags">
+              <span>Node.js</span><span>Express</span><span>SSE</span><span>Leaflet.js</span><span>Docker (Alpine)</span><span>Cloudflare Tunnel</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/Aflvk/smfd-santa-tracker" target="_blank" rel="noopener">View Repo ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: NYC EMS Dispatch Analysis -->
+        <article class="card project-card" data-tags="data">
+          <div class="card-top">
+            <div>
+              <span class="badge">Data Engineering &amp; Analytics · 545K+ Records</span>
+              <h3>NYC EMS Incident Dispatch Analysis</h3>
+            </div>
+            <span class="date-tag">Jan 2026</span>
+          </div>
+          <p class="card-desc">
+            Large-scale public-safety data pipeline analyzing over <strong>545,000 Queens, NY EMS dispatch records</strong> (2024–Aug. 2025) to surface response-time bottlenecks, seasonal demand curves, and high-volume dispatch zones.
+          </p>
+
+          <ul class="bullet-list">
+            <li>Queried and aggregated 545,000+ incident records in <strong>SQLite</strong> by severity tier, call type, and neighborhood dispatch zone.</li>
+            <li>Extended analysis in <strong>Python (Pandas, Matplotlib)</strong> and built an interactive <strong>Power BI</strong> dashboard highlighting seasonal response-time shifts and peak incident clusters.</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="tags">
+              <span>SQLite</span><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Power BI</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/Aflvk" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Career &amp; Engineering Track</p>
+          <h2>Experience</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item card">
+          <div class="card-top">
+            <div>
+              <h3>Software Engineer Intern</h3>
+              <p class="org">DigiPros Inc. · Great Neck, NY (Hybrid)</p>
+            </div>
+            <span class="date-tag">Sep 2026 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Develop full-stack web applications for international and U.S. enterprise clients inside a 10–20 engineer team using TypeScript, React, Next.js, Node.js, PostgreSQL, and AWS.</li>
+            <li>Built production frontend workflows for a UAE-based healthcare provider's online medical platform aligned with regional medical and data-privacy compliance standards.</li>
+            <li>Engineered an end-to-end full-stack inventory tracking system for a U.S.-based client, delivering real-time stock visibility, CRUD APIs, and operational dashboards.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item card">
+          <div class="card-top">
+            <div>
+              <h3>Undergraduate Computer Science Researcher (CAD Systems)</h3>
+              <p class="org">Adelphi University (Advised by CS Department Chair) · Garden City, NY</p>
+            </div>
+            <span class="date-tag">Oct 2026 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Sole developer designing and building an automated real-time Computer-Aided Dispatch (CAD) system for the Stewart Manor Fire Department (Python, FastAPI, WebSockets, Faster-Whisper/PyTorch, NumPy DSP, SQLite WAL).</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item card">
+          <div class="card-top">
+            <div>
+              <h3>IT Lab Lead &amp; Computer Science Tutor</h3>
+              <p class="org">Nassau Community College · Garden City, NY</p>
+            </div>
+            <span class="date-tag">Sep 2024 – Aug 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Maintained lab hardware, networking, and software environments for 100+ students while tutoring undergraduates in C, Java, Python, Data Structures &amp; Algorithms, and Cybersecurity.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item card">
+          <div class="card-top">
+            <div>
+              <h3>Founder &amp; Lead Technician</h3>
+              <p class="org">AflakTeK · New York, NY</p>
+            </div>
+            <span class="date-tag">Jan 2019 – Present</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Built 100+ custom PCs and diagnosed/repaired 200+ client systems on contract with a 95% first-time fix rate, advising clients on hardware/software optimization.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Toolbox</p>
+          <h2>Technical Skills</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Languages</h3>
+          <div class="tags">
+            <span>TypeScript</span><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span><span>C++</span><span>SQL</span><span>HTML5</span><span>CSS3</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Frameworks &amp; AI/Data</h3>
+          <div class="tags">
+            <span>React</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>FastAPI</span><span>PyTorch</span><span>Faster-Whisper</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Leaflet.js</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Cloud, Databases &amp; Infra</h3>
+          <div class="tags">
+            <span>PostgreSQL</span><span>SQLite (WAL)</span><span>Docker</span><span>AWS</span><span>Cloudflare Tunnel</span><span>WebSockets</span><span>Server-Sent Events</span><span>REST APIs</span><span>Git &amp; GitHub</span><span>Linux</span><span>Power BI</span>
+          </div>
+        </div>
+        <div class="card skill-group">
+          <h3>Education &amp; Certifications</h3>
+          <div class="tags">
+            <span>B.S. CS @ Adelphi (4.0)</span><span>Minor in Finance</span><span>A.S. CS @ NCC (4.0 Major)</span><span>CompTIA A+</span><span>TestOut PC Pro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honors & Leadership -->
+    <section id="honors" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Recognition &amp; Service</p>
+          <h2>Honors &amp; Leadership</h2>
+        </div>
+      </div>
+
+      <div class="honors-grid">
+        <div class="card">
+          <span class="badge badge-accent">Competitive Programming</span>
+          <h3>ICPC 2025 Regional Contest (Columbia University)</h3>
+          <p class="card-desc">Led Nassau Community College's #1 ranked team, solving 3/7 problems and outperforming multiple Ivy League university teams.</p>
+        </div>
+        <div class="card">
+          <span class="badge badge-green">Emergency Services</span>
+          <h3>Firefighter / Certified EMT — Stewart Manor FD</h3>
+          <p class="card-desc">Active volunteer Firefighter and NYS-certified EMT since Aug. 2025. Ranked <strong>#1 most active responder in 2026</strong> across fire, rescue, and EMS calls.</p>
+        </div>
+        <div class="card">
+          <span class="badge">Academic Honors</span>
+          <h3>Published Author &amp; ACM Club Treasurer</h3>
+          <p class="card-desc">Distinguished Honor Student at Nassau Community College (4.0 Major GPA), ACM Club Treasurer, and author of 2 papers published in <em>Veritas</em> (2023–2025).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="card contact-card">
+        <div>
+          <p class="eyebrow">Let's Connect</p>
+          <h2>Looking for a Summer 2027 SWE or Data Engineering Intern?</h2>
+          <p class="card-desc">I'm based in the New York City area and love building real-time systems, full-stack products, and applied AI tools. Reach out anytime.</p>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="mailto:aflak0508@gmail.com">Email Me</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/abdullah-aflak/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/Aflvk" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="Abdullah_Aflak_Resume.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© <span id="year">2026</span> Abdullah Aflak · New York, NY</span>
+    <span>Built with clean static HTML, CSS &amp; JS — zero bloat.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
